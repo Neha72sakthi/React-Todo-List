@@ -1,0 +1,149 @@
+.signin-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 32px;
+  background: #ffffff;
+  color: #1f2328;
+}
+
+.signin-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.github-mark {
+  display: block;
+  margin: 0 auto;
+}
+
+.signin-header h1 {
+  margin: 20px 0 16px;
+  font-size: 24px;
+  line-height: 1.25;
+  font-weight: 300;
+  letter-spacing: -0.5px;
+  text-align: center;
+}
+
+.signin-card {
+  width: 308px;
+  padding: 16px;
+  background: #f6f8fa;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.signin-card label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #1f2328;
+}
+
+.password-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+
+.password-heading label {
+  margin-bottom: 8px;
+}
+
+.password-heading a {
+  font-size: 12px;
+}
+
+.signin-card input {
+  display: block;
+  width: 100%;
+  height: 32px;
+  padding: 5px 12px;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #1f2328;
+  font-size: 14px;
+  line-height: 20px;
+  outline: none;
+}
+
+.signin-card input:focus {
+  border-color: #0969da;
+  box-shadow: 0 0 0 3px rgba(9, 105, 218, 0.3);
+}
+
+.signin-card button {
+  width: 100%;
+  height: 32px;
+  margin-top: 16px;
+  border: 1px solid rgba(27, 31, 36, 0.15);
+  border-radius: 6px;
+  background: #1f883d;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  cursor: pointer;
+}
+
+.signin-card button:hover {
+  background: #1a7f37;
+}
+
+.create-account {
+  width: 308px;
+  margin-top: 16px;
+  padding: 15px 20px;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  font-size: 14px;
+  text-align: center;
+  line-height: 20px;
+}
+
+.signin-page a {
+  color: #0969da;
+  text-decoration: none;
+}
+
+.signin-page a:hover {
+  text-decoration: underline;
+}
+
+.signin-footer {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  width: 100%;
+  margin-top: 80px;
+  padding: 16px;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.signin-footer a,
+.signin-footer a:last-child {
+  color: #656d76;
+}
+
+@media (max-width: 480px) {
+  .signin-page {
+    padding: 24px 16px 0;
+  }
+
+  .signin-card,
+  .create-account {
+    width: 100%;
+  }
+
+  .signin-footer {
+    flex-wrap: wrap;
+    margin-top: 48px;
+  }
+}
